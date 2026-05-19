@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aditya Madankar | Portfolio</title>
+    <style>
+        :root {
+            --orange: #E67E22;
+            --creme: #FDF6EC;
+            --dark-creme: #F5E6D3;
+            --charcoal: #2C3E50;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--creme);
+            color: var(--charcoal);
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        header {
+            max-width: 800px;
+            margin: 40px auto;
+            text-align: center;
+            padding: 40px 20px;
+            background-color: var(--dark-creme);
+            border-radius: 12px;
+            border-bottom: 5px solid var(--orange);
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            color: var(--orange);
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: 600;
+        }
+
+        main {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        section {
+            background: white;
+            padding: 30px;
+            margin-bottom: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(230, 126, 34, 0.05);
+        }
+
+        h2 {
+            color: var(--orange);
+            margin-bottom: 15px;
+            font-size: 1.5rem;
+            border-left: 4px solid var(--orange);
+            padding-left: 10px;
+        }
+
+        .services {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        @media (max-width: 600px) {
+            .services {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .service-box {
+            background-color: var(--creme);
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid var(--dark-creme);
+        }
+
+        .contact-btn {
+            display: inline-block;
+            background-color: var(--orange);
+            color: white;
+            padding: 12px 24px;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+            margin-top: 15px;
+            transition: background 0.3s;
+        }
+
+        .contact-btn:hover {
+            background-color: #D35400;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 0.9rem;
+            color: #7F8C8D;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Aditya Madankar</h1>
+        <p class="subtitle">Graphic Designer & UI/UX Designer</p>
+    </header>
+
+    <main>
+        <section id="about">
+            <h2>About Me</h2>
+            <p>Hello! I am Aditya Madankar, a passionate creator specializing in visual storytelling and digital experiences. I blend functional user interfaces with striking graphic layouts to build memorable digital products. My goal is to make designs that are both beautiful and easy for everyone to use.</p>
+        </section>
+
+        <section id="expertise">
+            <h2>What I Do</h2>
+            <div class="services">
+                <div class="service-box">
+                    <h3>UI/UX Design</h3>
+                    <p>Creating intuitive digital wireframes, user flows, and interactive prototypes that put the user experience first.</p>
+                </div>
+                <div class="service-box">
+                    <h3>Graphic Design</h3>
+                    <p>Crafting unique visual identities, branding materials, typography, and marketing assets that stand out.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Get In Touch</h2>
+            <p>Interested in collaborating on a project or hiring me for your design team? Let's connect and build something great together.</p>
+            <a href="mailto:your.email@example.com" class="contact-btn">Let's Talk</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Aditya Madankar. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
